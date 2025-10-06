@@ -1,0 +1,123 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="./index.css">
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Orbitron:wght@400;500;600;700;800;900&display=swap" rel="stylesheet">
+    <link href='https://unpkg.com/boxicons@2.1.4/css/boxicons.min.css' rel='stylesheet'>
+    <title>CryptoTrade Dashboard</title>
+</head>
+<body>
+    <div id="dashboard" class="dashboard">
+        <aside class="sidebar">
+            <a href="index.html" class="back-home"><i class='bx bx-arrow-back'></i> Back to Home</a>
+            <div class="logo">
+                <i class='bx bxs-diamond'></i> CRYPTO<span>TRADE</span>
+            </div>
+            <nav class="sidebar-nav">
+                <div class="nav-section">
+                    <h3>GENERAL</h3>
+                    <ul>
+                        <li class="active"><a href="#"><i class='bx bx-line-chart'></i>Dashboard</a></li>
+                        <li><a href="#"><i class='bx bx-bar-chart-alt-2'></i>Analytics</a></li>
+                        <li><a href="#"><i class='bx bx-chip'></i>Models</a></li>
+                    </ul>
+                </div>
+            </nav>
+        </aside>
+
+        <main class="main-content">
+            <header class="top-bar">
+                <div class="search-bar">
+                    <input type="text" placeholder="Search">
+                    <span class="shortcut-hint">⌘ F</span>
+                </div>
+                <div class="top-bar-right">
+                    <button class="icon-btn"><i class='bx bx-star'></i></button>
+                    <button class="icon-btn"><i class='bx bx-cog'></i></button>
+                    <button class="icon-btn"><i class='bx bx-bell'></i></button>
+                </div>
+            </header>
+
+            <div class="dashboard-grid">
+                <div class="card stats-card">
+                    <h3>ACTIVE MODELS</h3>
+                    <div class="stat-value">3/3</div>
+                    <div class="stat-label">All Systems Operational</div>
+                </div>
+
+                <div class="card stats-card">
+                    <h3>API USAGE</h3>
+                    <div class="stat-value">8.2k/10k</div>
+                    <div class="stat-label">Requests this month</div>
+                </div>
+
+                <div class="card stats-card">
+                    <h3>SYSTEM STATUS</h3>
+                    <div class="stat-value">99.9%</div>
+                    <div class="stat-label">Uptime</div>
+                </div>
+
+                <div class="card performance-card">
+                    <h3>MODEL PERFORMANCE</h3>
+                    <div class="performance-list">
+                        <div class="performance-item">
+                            <div class="item-info">
+                                <span class="model-name">Customer-Pred-01</span>
+                                <span class="status active">94.2% Accuracy</span>
+                            </div>
+                            <div class="progress-bar">
+                                <div class="progress" style="width: 94.2%"></div>
+                            </div>
+                        </div>
+                        <div class="performance-item">
+                            <div class="item-info">
+                                <span class="model-name">Vision-Detect-03</span>
+                                <span class="status active">92.8% Accuracy</span>
+                            </div>
+                            <div class="progress-bar">
+                                <div class="progress" style="width: 92.8%"></div>
+                            </div>
+                        </div>
+                        <div class="performance-item">
+                            <div class="item-info">
+                                <span class="model-name">NLP-Sentiment-02</span>
+                                <span class="status active">88.3% Accuracy</span>
+                            </div>
+                            <div class="progress-bar">
+                                <div class="progress" style="width: 88.3%"></div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="card service-health-card">
+                    <h3>SERVICE HEALTH</h3>
+                    <div class="service-list">
+                        <div class="service-item">
+                            <span class="service-name">Machine Learning Pipeline</span>
+                            <span class="service-status operational">45ms</span>
+                        </div>
+                        <div class="service-item">
+                            <span class="service-name">Computer Vision API</span>
+                            <span class="service-status operational">62ms</span>
+                        </div>
+                        <div class="service-item">
+                            <span class="service-name">NLP Services</span>
+                            <span class="service-status operational">33ms</span>
+                        </div>
+                        <div class="service-item">
+                            <span class="service-name">Edge AI systems</span>
+                            <span class="service-status degraded">95ms</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </main>
+    </div>
+    <script src="theme.js"></script>
+    <script src="main.js"></script>
+</body>
+</html>
+
